@@ -12,7 +12,6 @@
 		{"id":"7fb5cf31156e93e2","x":-680,"y":-782,"width":250,"height":142,"color":"4","type":"text","text":"Entrance"},
 		{"id":"58d16f642546e182","type":"text","text":"Room with fallen tower","x":-29,"y":258,"width":360,"height":180},
 		{"id":"91fbfc58230ade25","x":1184,"y":31,"width":250,"height":60,"color":"6","type":"text","text":""},
-		{"id":"f68bb47fb8d1e84c","x":880,"y":660,"width":250,"height":60,"type":"text","text":"Dead end"},
 		{"id":"f49a1a3ad31cf201","x":945,"y":318,"width":250,"height":100,"color":"1","type":"text","text":"30 ft high cave\nShadows"},
 		{"id":"45f7fb0ab0ccae54","type":"text","text":"pitch black? maybe underdark","x":-837,"y":1981,"width":250,"height":140},
 		{"id":"339d3ccdff2dd32a","type":"text","text":"Nothing of interest?","x":-444,"y":2221,"width":250,"height":160},
@@ -31,17 +30,18 @@
 		{"id":"9865b768de6cceb4","type":"text","text":"nothing","x":-24,"y":1720,"width":250,"height":90},
 		{"id":"d4e79bee3c109bcf","x":226,"y":1434,"width":250,"height":128,"color":"1","type":"text","text":"Additional remorhaz"},
 		{"id":"10c0936b1200496f","x":1465,"y":228,"width":250,"height":60,"color":"6","type":"text","text":""},
-		{"id":"0d5080df8fb1fc55","x":351,"y":810,"width":250,"height":144,"type":"text","text":"Dead end\nUneven ceiling 15-30ft\nThin, but solid, translucent wall?"},
 		{"id":"f69b108f1246b1c6","type":"text","text":"","x":1501,"y":2170,"width":250,"height":60,"color":"6"},
 		{"id":"16d527775b764596","type":"text","text":"","x":1772,"y":2438,"width":250,"height":60,"color":"6"},
 		{"id":"2be736f4d681f2ce","type":"text","text":"","x":1751,"y":2771,"width":250,"height":60,"color":"6"},
 		{"id":"bd87f50b71597ac9","type":"text","text":"","x":1376,"y":2951,"width":250,"height":60,"color":"6"},
 		{"id":"0068840623d6916b","type":"text","text":"Grove of alive frosty trees\nIcy earth floor\nPurple pears?\n\nLow wall\n\n6 exits\n\nLARGE HYENA\n","x":1151,"y":2364,"width":350,"height":247,"color":"1"},
 		{"id":"9d09b52ca0a1ba10","type":"text","text":"","x":1020,"y":2891,"width":50,"height":60},
-		{"id":"ccba8d3d4205832b","x":1242,"y":660,"width":250,"height":180,"type":"text","text":"20ft high domed ceiling\n"},
 		{"id":"289301f8a49b49cd","x":1492,"y":387,"width":250,"height":101,"color":"1","type":"text","text":""},
 		{"id":"9039016fa5ceeb77","x":1562,"y":540,"width":250,"height":60,"color":"6","type":"text","text":""},
-		{"id":"133977b698bb4cba","x":1635,"y":720,"width":160,"height":60,"type":"text","text":"Very small room"}
+		{"id":"f68bb47fb8d1e84c","x":840,"y":510,"width":105,"height":60,"type":"text","text":"Dead end"},
+		{"id":"ccba8d3d4205832b","x":1070,"y":660,"width":250,"height":220,"type":"text","text":"20ft high domed ceiling\n"},
+		{"id":"133977b698bb4cba","x":1482,"y":720,"width":160,"height":60,"type":"text","text":"Very small room"},
+		{"id":"0d5080df8fb1fc55","x":476,"y":840,"width":250,"height":144,"type":"text","text":"Dead end\nUneven ceiling 15-30ft\nThin, but solid, translucent wall?"}
 	],
 	"edges":[
 		{"id":"c236a58f4e4f6c00","fromNode":"b72b1e3d42af6ecd","fromSide":"right","toNode":"14384d25a390c2df","toSide":"left"},
@@ -81,7 +81,6 @@
 		{"id":"43e11bdf76ea2850","fromNode":"f49a1a3ad31cf201","fromSide":"top","toNode":"91fbfc58230ade25","toSide":"bottom","label":"NE"},
 		{"id":"c5c617f502088260","fromNode":"f49a1a3ad31cf201","fromSide":"right","toNode":"10c0936b1200496f","toSide":"left","label":"E"},
 		{"id":"15f5211fa8b684e7","fromNode":"f49a1a3ad31cf201","fromSide":"bottom","toNode":"ccba8d3d4205832b","toSide":"top","label":"SE"},
-		{"id":"3e4b376be812613b","fromNode":"f49a1a3ad31cf201","fromSide":"bottom","toNode":"f68bb47fb8d1e84c","toSide":"top","label":"S"},
 		{"id":"27b711b25385820b","fromNode":"ccba8d3d4205832b","fromSide":"right","toNode":"133977b698bb4cba","toSide":"left","label":"E"},
 		{"id":"7a34c25b2f568874","fromNode":"ccba8d3d4205832b","fromSide":"left","toNode":"0d5080df8fb1fc55","toSide":"right","label":"SW"},
 		{"id":"0afedf1a7388301e","fromNode":"133977b698bb4cba","fromSide":"top","toNode":"9039016fa5ceeb77","toSide":"bottom","label":"N"},
@@ -90,8 +89,9 @@
 		{"id":"88f22cbf6f50d632","fromNode":"15a050b7edb6e985","fromSide":"bottom","toNode":"e2353a113e10e9f0","toSide":"left","label":"S⬇️"},
 		{"id":"70dd918c41473cc0","fromNode":"0c705816a5f201e6","fromSide":"bottom","toNode":"9865b768de6cceb4","toSide":"top"},
 		{"id":"f202c95dc540e70c","fromNode":"9865b768de6cceb4","fromSide":"top","toNode":"d4e79bee3c109bcf","toSide":"bottom"},
-		{"id":"483264e1c1d11aaa","fromNode":"0d5080df8fb1fc55","fromSide":"bottom","toNode":"0c0f3138a7db8343","toSide":"top","color":"2","label":"unclear"},
+		{"id":"483264e1c1d11aaa","fromNode":"0d5080df8fb1fc55","fromSide":"left","toNode":"0c0f3138a7db8343","toSide":"top","color":"2","label":"unclear"},
 		{"id":"070752445fe67e92","fromNode":"e2353a113e10e9f0","fromSide":"bottom","toNode":"f69b108f1246b1c6","toSide":"top","color":"2","label":"unclear"},
-		{"id":"e97e0113b16e0f8a","fromNode":"10c0936b1200496f","fromSide":"bottom","toNode":"289301f8a49b49cd","toSide":"top","label":"light"}
+		{"id":"e97e0113b16e0f8a","fromNode":"10c0936b1200496f","fromSide":"bottom","toNode":"289301f8a49b49cd","toSide":"top","label":"light"},
+		{"id":"9dc555318cc861bc","fromNode":"f49a1a3ad31cf201","fromSide":"bottom","toNode":"f68bb47fb8d1e84c","toSide":"right","label":"S"}
 	]
 }
