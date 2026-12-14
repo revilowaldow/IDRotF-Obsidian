@@ -41,7 +41,7 @@
 		{"id":"f68bb47fb8d1e84c","x":840,"y":510,"width":105,"height":60,"type":"text","text":"Dead end"},
 		{"id":"ccba8d3d4205832b","x":1070,"y":660,"width":250,"height":220,"type":"text","text":"20ft high domed ceiling\n"},
 		{"id":"133977b698bb4cba","x":1482,"y":720,"width":160,"height":60,"type":"text","text":"Very small room"},
-		{"id":"0d5080df8fb1fc55","x":476,"y":840,"width":250,"height":144,"type":"text","text":"Dead end\nUneven ceiling 15-30ft\nThin, but solid, translucent wall?"}
+		{"id":"0d5080df8fb1fc55","x":476,"y":840,"width":250,"height":300,"type":"text","text":"Dead end\nUneven ceiling 15-30ft\nThin, but solid, translucent wall?\n\nMalevolent voice\nDrakarith cursed\nFrozen bones, ancient treasures"}
 	],
 	"edges":[
 		{"id":"c236a58f4e4f6c00","fromNode":"b72b1e3d42af6ecd","fromSide":"right","toNode":"14384d25a390c2df","toSide":"left"},
