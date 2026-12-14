@@ -13,7 +13,7 @@
 		{"id":"58d16f642546e182","type":"text","text":"Room with fallen tower","x":-29,"y":258,"width":360,"height":180},
 		{"id":"91fbfc58230ade25","x":1184,"y":31,"width":250,"height":60,"color":"6","type":"text","text":""},
 		{"id":"f68bb47fb8d1e84c","x":880,"y":660,"width":250,"height":60,"type":"text","text":"Dead end"},
-		{"id":"f49a1a3ad31cf201","x":945,"y":318,"width":250,"height":100,"type":"text","text":"30 ft high cave"},
+		{"id":"f49a1a3ad31cf201","x":945,"y":318,"width":250,"height":100,"color":"1","type":"text","text":"30 ft high cave"},
 		{"id":"ccba8d3d4205832b","x":1309,"y":660,"width":250,"height":180,"type":"text","text":"20ft high domed ceiling\n"},
 		{"id":"133977b698bb4cba","x":1760,"y":720,"width":160,"height":60,"type":"text","text":"Very small room"},
 		{"id":"9039016fa5ceeb77","x":1724,"y":488,"width":250,"height":60,"color":"6","type":"text","text":""},
