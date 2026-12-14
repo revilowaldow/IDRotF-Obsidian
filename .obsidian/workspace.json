@@ -54,21 +54,9 @@
               "icon": "lucide-file",
               "title": "11 25 - Session 48"
             }
-          },
-          {
-            "id": "c7347aeef1253b64",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -246,7 +234,7 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "c7347aeef1253b64",
+  "active": "bc0d0c57014df58e",
   "lastOpenFiles": [
     "Assets/Characters/Iron Golem Head.png",
     "Assets/Maps/Caves.png",
