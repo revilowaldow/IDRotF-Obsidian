@@ -8,38 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "af438325bcdf27a4",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Session Notes/2026/10 22 - Session 46.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "10 22 - Session 46"
-            }
-          },
-          {
-            "id": "5e253dfa76941872",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Session Notes/2026/10 24 - Session 47.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "10 24 - Session 47"
-            }
-          },
-          {
             "id": "bc0d0c57014df58e",
             "type": "leaf",
             "pinned": true,
@@ -54,9 +22,25 @@
               "icon": "lucide-file",
               "title": "11 25 - Session 48"
             }
+          },
+          {
+            "id": "16208e11e3a87721",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/2026/12 14 - Session 49.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "12 14 - Session 49"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -234,14 +218,15 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "bc0d0c57014df58e",
+  "active": "16208e11e3a87721",
   "lastOpenFiles": [
+    "Session Notes/2026/11 25 - Session 48.md",
+    "Session Notes/2026/10 22 - Session 46.md",
+    "Session Notes/2026/10 24 - Session 47.md",
+    "Session Notes/2026/12 14 - Session 49.md",
     "Assets/Characters/Iron Golem Head.png",
     "Assets/Maps/Caves.png",
-    "Session Notes/2026/11 25 - Session 48.md",
     "Assets/Items/The Ranger's Folly.png",
-    "Session Notes/2026/10 24 - Session 47.md",
-    "Session Notes/2026/10 22 - Session 46.md",
     "Assets/Maps/Revel's End.png",
     "Assets/Maps/Pasted image 20260422211751.png",
     "Assets/Maps/Pasted image 20260219220843.png",
