@@ -38,9 +38,26 @@
               "icon": "lucide-file",
               "title": "12 14 - Session 49"
             }
+          },
+          {
+            "id": "58edd047f2cba747",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Session Notes/2026/Glacier Cave.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 26,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Glacier Cave"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -218,10 +235,11 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "16208e11e3a87721",
+  "active": "58edd047f2cba747",
   "lastOpenFiles": [
-    "Session Notes/2026/11 25 - Session 48.md",
     "Session Notes/2026/12 14 - Session 49.md",
+    "Session Notes/2026/Glacier Cave.canvas",
+    "Session Notes/2026/11 25 - Session 48.md",
     "Session Notes/2026/10 22 - Session 46.md",
     "Session Notes/2026/10 24 - Session 47.md",
     "Assets/Characters/Iron Golem Head.png",
@@ -257,7 +275,6 @@
     "Session Notes/2025/10 25 - Session 31.md",
     "Locations/Ten Towns/Lonelywood/The Lucky Liar.md",
     "Session Notes/2023/08 24 - Session 2.md",
-    "NPCs/Ravisin.md",
     "Locations/Verbeeg Cave.canvas",
     "Locations/Lost Spire.canvas",
     "Assets/Sheet Backups/fvtt-Actor-nilak-'cloud'-northbrook-20260122.json",
