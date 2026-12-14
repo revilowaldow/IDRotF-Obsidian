@@ -5,14 +5,15 @@
 		{"id":"58d16f642546e182","x":-55,"y":220,"width":385,"height":180,"type":"text","text":"Room with fallen tower"},
 		{"id":"ba1e8f1223769940","x":-365,"y":60,"width":250,"height":60,"type":"text","text":"Burrowed hole to ???"},
 		{"id":"2ee00651d0c785e6","x":299,"y":1167,"width":250,"height":60,"type":"text","text":""},
-		{"id":"0c705816a5f201e6","type":"text","text":"Room, 100ft x 60 ft wide 40ft ceiling\n\n1 Remorhaz\n\nPools, wet, dripping\nGeysers 🔥\n","x":-282,"y":1087,"width":420,"height":220,"color":"5"},
+		{"id":"0c705816a5f201e6","type":"text","text":"Room, 100ft x 60 ft wide 40ft ceiling\n\n1 Remorhaz\n\nPools, wet, dripping\nGeysers 🔥\n","x":-282,"y":1087,"width":420,"height":220,"color":"1"},
 		{"id":"0c0f3138a7db8343","x":-197,"y":960,"width":250,"height":60,"type":"text","text":""},
-		{"id":"45f7fb0ab0ccae54","x":-661,"y":1488,"width":250,"height":140,"type":"text","text":"pitch black? maybe underdark"},
 		{"id":"9865b768de6cceb4","x":320,"y":1418,"width":250,"height":140,"type":"text","text":""},
-		{"id":"7aeae7831544b9e8","x":-215,"y":2802,"width":250,"height":60,"type":"text","text":""},
-		{"id":"2ac40dea2b72c7db","x":-260,"y":2382,"width":340,"height":292,"type":"text","text":"forest of icicles (5ft)\n\nblack stone building\nwizards, rime covered statues on pedestals\n\n5ft high platform\nlow wall \nsteps"},
-		{"id":"c8cbe72b31c835bd","x":17,"y":2120,"width":250,"height":60,"type":"text","text":""},
-		{"id":"339d3ccdff2dd32a","x":-411,"y":2070,"width":250,"height":160,"type":"text","text":""}
+		{"id":"2ac40dea2b72c7db","x":-260,"y":2252,"width":340,"height":292,"color":"1","type":"text","text":"forest of icicles (5ft)\n\nblack stone building\nwizards, rime covered statues on pedestals\n\n5ft high platform\nlow wall with steps\n\nTwo drow warriors keeping watch?"},
+		{"id":"339d3ccdff2dd32a","x":-407,"y":1920,"width":250,"height":160,"type":"text","text":"Nothing of interest?"},
+		{"id":"7aeae7831544b9e8","x":-215,"y":2680,"width":250,"height":220,"color":"1","type":"text","text":"Mostly Collapsed building\nOld workshop\nOffice\nDrow Mage\n\nVery hot brimstone cube?\n\nDead end"},
+		{"id":"c8cbe72b31c835bd","x":35,"y":1920,"width":250,"height":160,"type":"text","text":"Iceicles\nSmashed ice wall\nTower?"},
+		{"id":"1fccf656154a3f8e","x":195,"y":2252,"width":250,"height":208,"type":"text","text":"Curved stone building?"},
+		{"id":"45f7fb0ab0ccae54","x":-800,"y":1680,"width":250,"height":140,"type":"text","text":"pitch black? maybe underdark"}
 	],
 	"edges":[
 		{"id":"c236a58f4e4f6c00","fromNode":"b72b1e3d42af6ecd","fromSide":"right","toNode":"14384d25a390c2df","toSide":"left"},
@@ -24,8 +25,9 @@
 		{"id":"27c483689c0d5bfe","fromNode":"0c705816a5f201e6","fromSide":"right","toNode":"2ee00651d0c785e6","toSide":"left"},
 		{"id":"922d509c9b0058fc","fromNode":"0c705816a5f201e6","fromSide":"bottom","toNode":"2ac40dea2b72c7db","toSide":"top","label":"tunnel, 130ft ⬇️"},
 		{"id":"c59e548fcf59129c","fromNode":"0c705816a5f201e6","fromSide":"bottom","toNode":"9865b768de6cceb4","toSide":"top"},
-		{"id":"de97706f232dfacb","fromNode":"2ac40dea2b72c7db","fromSide":"top","toNode":"c8cbe72b31c835bd","toSide":"bottom","label":"NE"},
+		{"id":"de97706f232dfacb","fromNode":"2ac40dea2b72c7db","fromSide":"top","toNode":"c8cbe72b31c835bd","toSide":"bottom","label":"NE\n30ft"},
 		{"id":"bab80ff81c6c2359","fromNode":"2ac40dea2b72c7db","fromSide":"top","toNode":"339d3ccdff2dd32a","toSide":"bottom","label":"NW"},
-		{"id":"2e3a26c82652caad","fromNode":"2ac40dea2b72c7db","fromSide":"bottom","toNode":"7aeae7831544b9e8","toSide":"top","label":"S"}
+		{"id":"2e3a26c82652caad","fromNode":"2ac40dea2b72c7db","fromSide":"bottom","toNode":"7aeae7831544b9e8","toSide":"top","label":"S"},
+		{"id":"c5f84385281faeaf","fromNode":"c8cbe72b31c835bd","fromSide":"bottom","toNode":"1fccf656154a3f8e","toSide":"top","label":"SE"}
 	]
 }
