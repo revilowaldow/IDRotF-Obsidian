@@ -18,7 +18,7 @@
 		{"id":"2be736f4d681f2ce","type":"text","text":"","x":1655,"y":2460,"width":250,"height":60},
 		{"id":"16d527775b764596","type":"text","text":"","x":1676,"y":2127,"width":250,"height":60},
 		{"id":"f69b108f1246b1c6","type":"text","text":"","x":1405,"y":1859,"width":250,"height":60},
-		{"id":"0068840623d6916b","type":"text","text":"Grove of alive frosty trees\nIcy earth floor\nPurple pears?\n\nLow wall\n\n6 exits\n","x":1055,"y":2053,"width":350,"height":247},
+		{"id":"0068840623d6916b","type":"text","text":"Grove of alive frosty trees\nIcy earth floor\nPurple pears?\n\nLow wall\n\n6 exits\n\nLARGE HYENA\n","x":1055,"y":2053,"width":350,"height":247,"color":"1"},
 		{"id":"bd87f50b71597ac9","type":"text","text":"","x":1280,"y":2640,"width":250,"height":60},
 		{"id":"9865b768de6cceb4","type":"text","text":"","x":260,"y":1468,"width":250,"height":90},
 		{"id":"7f2690d63b669244","type":"text","text":"","x":640,"y":1630,"width":250,"height":50},
@@ -32,7 +32,8 @@
 		{"id":"e5bf8511c952648a","type":"text","text":"Flameskull room 2","x":-305,"y":-689,"width":250,"height":99,"color":"1"},
 		{"id":"7fb5cf31156e93e2","x":-680,"y":-782,"width":250,"height":142,"color":"4","type":"text","text":"Entrance"},
 		{"id":"58d16f642546e182","type":"text","text":"Room with fallen tower","x":-29,"y":258,"width":360,"height":180},
-		{"id":"ba1e8f1223769940","type":"text","text":"Burrowed hole to ???","x":-370,"y":520,"width":250,"height":60}
+		{"id":"ba1e8f1223769940","type":"text","text":"Burrowed hole to ???","x":-370,"y":520,"width":250,"height":60},
+		{"id":"d79e17d52747276a","x":680,"y":600,"width":250,"height":160,"type":"text","text":""}
 	],
 	"edges":[
 		{"id":"c236a58f4e4f6c00","fromNode":"b72b1e3d42af6ecd","fromSide":"right","toNode":"14384d25a390c2df","toSide":"left"},
